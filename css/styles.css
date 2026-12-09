@@ -153,9 +153,7 @@ button {
   transform: translateY(0);
 }
 
-/* "Brick stacking" variant — used in the About section.
-   Starts further down and settles into place, staggered per
-   element via the inline --brick-delay custom property. */
+/* "Brick stacking" variant */
 .reveal-brick {
   opacity: 0;
   transform: translateY(64px);
@@ -175,9 +173,7 @@ button {
   }
 }
 
-/* Above-the-fold hero content: same fade+slide, but triggered
-   immediately on load rather than waiting for a scroll observer
-   (since it's already in view when the page opens). */
+/* Above-the-fold hero content */
 .reveal-onload {
   opacity: 0;
   transform: translateY(20px);
@@ -313,8 +309,7 @@ button {
   color: var(--color-black);
 }
 
-/* "View Case Study" appears inside wide columns — keep it sized
-   to its own content, never stretched to the row's width */
+/* "View Case Study" */
 .preview-details .btn,
 .project-row-details .btn {
   align-self: flex-start;
